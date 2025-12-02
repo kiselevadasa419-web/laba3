@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArtStorePaymentSystem", "ArtStorePaymentSystem\ArtStorePaymentSystem.csproj", "{A3BEB640-C5F7-5EFD-77A7-AE7E36F704A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3BEB640-C5F7-5EFD-77A7-AE7E36F704A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3BEB640-C5F7-5EFD-77A7-AE7E36F704A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3BEB640-C5F7-5EFD-77A7-AE7E36F704A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3BEB640-C5F7-5EFD-77A7-AE7E36F704A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F0C5DE1-8B8C-4635-BB04-821166E2F1C6}
+	EndGlobalSection
+EndGlobal
